@@ -1,0 +1,5 @@
+{
+  "ender.http.not_found": "Ressource introuvable",
+  "ender.http.method_not_allowed": "Méthode non autorisée",
+  "ender.http.internal_server_error": "Erreur interne du serveur"
+}

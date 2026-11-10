@@ -12,7 +12,9 @@
   "require": {
     "php": "^8.4",
     "ender/http-foundation": "^0.1",
-    "ender/routing": "^0.1"
+    "ender/routing": "^0.1",
+    "ender/event-dispatcher": "^0.1",
+    "galactic-shrine/translation-contracts": "^0.1"
   },
   "autoload": {
     "psr-4": {
