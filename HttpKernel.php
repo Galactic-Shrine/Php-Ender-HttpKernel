@@ -71,11 +71,12 @@ final class HttpKernel implements RequestHandlerInterface
 
     private function BuildPipeline(): RequestHandlerInterface
     {
-        $Handler = new class($this->Router) implements RequestHandlerInterface {
-            public function __construct(private readonly Router $Router) {}
+        $Handler = new class($this->Router, $this->Events) implements RequestHandlerInterface {
+            public function __construct(private readonly Router $Router, private readonly ?EventDispatcher $Events) {}
             public function Handle(Request $Request): Response
             {
                 $Route = $this->Router->Match($Request->Method, $Request->Path);
+                $this->Events?->Dispatch(new \GalacticShrine\Ender\HttpKernel\Event\RouteMatchedEvent($Request, $Route));
                 $Response = ($Route->Handler)($Request, $Route->Parameters);
                 if (!$Response instanceof Response) {
                     throw new \LogicException('HTTP handlers must return an Ender Response.');
