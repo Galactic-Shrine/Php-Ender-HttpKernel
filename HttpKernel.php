@@ -47,6 +47,15 @@ final class HttpKernel implements RequestHandlerInterface
             $Response = new Response($Request->Method === 'OPTIONS' ? '' : $this->Text('ender.http.method_not_allowed', 'Method Not Allowed'),
                 $Request->Method === 'OPTIONS' ? 204 : 405,
                 ['allow' => implode(', ', $Error->Methods)]);
+        } catch (\GalacticShrine\Ender\HttpFoundation\HttpException $Error) {
+            $Event = new KernelExceptionEvent($Request, $Error);
+            $this->Events?->Dispatch($Event);
+            $Message = match ($Error->StatusCode) {
+                404 => $this->Text('ender.http.not_found', 'Not Found'),
+                403 => $this->Text('ender.http.access_denied', 'Access Denied'),
+                default => $Error->StatusCode >= 500 ? $this->Text('ender.http.internal_server_error', 'Internal Server Error') : 'Request Failed',
+            };
+            $Response = $Event->Response ?? new Response($Message, $Error->StatusCode, $Error->Headers);
         } catch (Throwable $Error) {
             if ($this->ErrorLogger !== null) { ($this->ErrorLogger)($Error); }
             $Event = new KernelExceptionEvent($Request, $Error);
