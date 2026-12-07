@@ -22,6 +22,7 @@ final class HttpKernel implements RequestHandlerInterface
 {
     /** @var list<MiddlewareInterface> */
     private array $Middlewares = [];
+    private ?string $RequestLocale = null;
 
     public function __construct(
         private readonly Router $Router,
@@ -29,6 +30,7 @@ final class HttpKernel implements RequestHandlerInterface
         private readonly ?EventDispatcher $Events = null,
         private readonly ?TranslatorInterface $Translator = null,
         private readonly string $Locale = 'en',
+        private readonly ?\Closure $LocaleResolver = null,
     ) {}
 
     public function AddMiddleware(MiddlewareInterface $Middleware): void
@@ -37,6 +39,22 @@ final class HttpKernel implements RequestHandlerInterface
     }
 
     public function Handle(Request $Request): Response
+    {
+        $PreviousLocale = $this->RequestLocale;
+        try {
+            $this->RequestLocale = $this->LocaleResolver === null ? $this->Locale : ($this->LocaleResolver)($Request);
+            return $this->HandleRequest($Request);
+        } finally {
+            $this->RequestLocale = $PreviousLocale;
+        }
+    }
+
+    public function Locale(): string
+    {
+        return $this->RequestLocale ?? $this->Locale;
+    }
+
+    private function HandleRequest(Request $Request): Response
     {
         try {
             $this->Events?->Dispatch(new RequestReceivedEvent($Request));
@@ -75,7 +93,7 @@ final class HttpKernel implements RequestHandlerInterface
     private function Text(string $Key, string $Fallback): string
     {
         return (new TranslatableMessage($Key, [], $Fallback, 'http'))
-            ->Render($this->Translator, $this->Locale);
+            ->Render($this->Translator, $this->Locale());
     }
 
     private function BuildPipeline(): RequestHandlerInterface
