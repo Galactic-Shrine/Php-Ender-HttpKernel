@@ -11,6 +11,7 @@ use GalacticShrine\Ender\HttpKernel\Event\KernelExceptionEvent;
 use GalacticShrine\Ender\HttpKernel\Event\RequestReceivedEvent;
 use GalacticShrine\Ender\HttpKernel\Event\ResponseCreatedEvent;
 use GalacticShrine\Ender\Routing\Router;
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use GalacticShrine\Translation\Contracts\TranslatorInterface;
 use GalacticShrine\Translation\Contracts\TranslatableMessage;
 use GalacticShrine\Ender\Routing\Exception\RouteNotFoundException;
@@ -56,31 +57,32 @@ final class HttpKernel implements RequestHandlerInterface
 
     private function HandleRequest(Request $Request): Response
     {
+        $IsDefaultError = false;
         try {
             $this->Events?->Dispatch(new RequestReceivedEvent($Request));
             $Response = $this->BuildPipeline()->Handle($Request);
         } catch (RouteNotFoundException) {
+            $IsDefaultError = true;
             $Response = new Response($this->Text('ender.http.not_found', 'Not Found'), 404);
         } catch (MethodNotAllowedException $Error) {
+            $IsDefaultError = $Request->Method !== 'OPTIONS';
             $Response = new Response($Request->Method === 'OPTIONS' ? '' : $this->Text('ender.http.method_not_allowed', 'Method Not Allowed'),
                 $Request->Method === 'OPTIONS' ? 204 : 405,
                 ['allow' => implode(', ', $Error->Methods)]);
         } catch (\GalacticShrine\Ender\HttpFoundation\HttpException $Error) {
             $Event = new KernelExceptionEvent($Request, $Error);
             $this->Events?->Dispatch($Event);
-            $Message = match ($Error->StatusCode) {
-                404 => $this->Text('ender.http.not_found', 'Not Found'),
-                403 => $this->Text('ender.http.access_denied', 'Access Denied'),
-                default => $Error->StatusCode >= 500 ? $this->Text('ender.http.internal_server_error', 'Internal Server Error') : 'Request Failed',
-            };
+            $IsDefaultError = $Event->Response === null;
+            $Message = $this->Render($Error->GetTranslatableMessage());
             $Response = $Event->Response ?? new Response($Message, $Error->StatusCode, $Error->Headers);
         } catch (Throwable $Error) {
             if ($this->ErrorLogger !== null) { ($this->ErrorLogger)($Error); }
             $Event = new KernelExceptionEvent($Request, $Error);
             $this->Events?->Dispatch($Event);
-            $Response = $Event->Response ?? new Response($this->Text('ender.http.internal_server_error', 'Internal Server Error'), 500);
+            $IsDefaultError = $Event->Response === null;
+            $Response = $Event->Response ?? new Response($this->PublicError($Error), 500);
         }
-        $Event = new ResponseCreatedEvent($Request, $Response);
+        $Event = new ResponseCreatedEvent($Request, $Response, $IsDefaultError);
         $this->Events?->Dispatch($Event);
         $Response = $Event->Response;
         if (strtoupper($Request->Method) === 'HEAD' || in_array($Response->StatusCode, [204, 304], true)) {
@@ -92,8 +94,20 @@ final class HttpKernel implements RequestHandlerInterface
 
     private function Text(string $Key, string $Fallback): string
     {
-        return (new TranslatableMessage($Key, [], $Fallback, 'http'))
-            ->Render($this->Translator, $this->Locale());
+        return $this->Render(new TranslatableMessage($Key, [], $Fallback, 'http'));
+    }
+
+    private function PublicError(Throwable $Error): string
+    {
+        $Message = ExceptionMessages::FindAttached($Error);
+        return $Message !== null
+            ? $this->Render($Message)
+            : $this->Text('ender.http.internal_server_error', 'Internal Server Error');
+    }
+
+    private function Render(TranslatableMessage $Message): string
+    {
+        return ExceptionMessages::Render($Message, $this->Translator, $this->Locale());
     }
 
     private function BuildPipeline(): RequestHandlerInterface
@@ -106,7 +120,10 @@ final class HttpKernel implements RequestHandlerInterface
                 $this->Events?->Dispatch(new \GalacticShrine\Ender\HttpKernel\Event\RouteMatchedEvent($Request, $Route));
                 $Response = ($Route->Handler)($Request, $Route->Parameters);
                 if (!$Response instanceof Response) {
-                    throw new \LogicException('HTTP handlers must return an Ender Response.');
+                    throw ExceptionMessages::Attach(
+                        new \LogicException('HTTP handlers must return an Ender Response.'),
+                        'ender.http.handler_response_invalid',
+                    );
                 }
                 return $Response;
             }

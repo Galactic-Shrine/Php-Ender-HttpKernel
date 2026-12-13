@@ -1,0 +1,4 @@
+ender.http.not_found: "نه کشف"
+ender.http.method_not_allowed: "د اجازه نه ده"
+ender.http.internal_server_error: "د داخلي سرور خطا"
+ender.http.handler_response_invalid: "د درخواست د معتبر رد نه کړي."

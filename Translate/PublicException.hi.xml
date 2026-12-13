@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">नहीं मिला</text>
+  <text key="ender.http.method_not_allowed">विधि की अनुमति नहीं</text>
+  <text key="ender.http.internal_server_error">आंतरिक सर्वर त्रुटि</text>
+  <text key="ender.http.handler_response_invalid">आवेदन वैध प्रतिक्रिया का उत्पादन नहीं कर सकता है।</text>
+</translations>

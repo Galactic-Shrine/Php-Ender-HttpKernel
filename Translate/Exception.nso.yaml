@@ -1,0 +1,3 @@
+ender.http.not_found: "Moka"
+ender.http.method_not_allowed: "Methode ya Moka"
+ender.http.internal_server_error: "Moka Moka"

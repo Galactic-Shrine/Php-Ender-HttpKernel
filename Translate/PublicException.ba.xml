@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Ғаризаларҙы</text>
+  <text key="ender.http.method_not_allowed">Цитата килтереү индексы</text>
+  <text key="ender.http.internal_server_error">Цитата килтереү индексы</text>
+  <text key="ender.http.handler_response_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+</translations>

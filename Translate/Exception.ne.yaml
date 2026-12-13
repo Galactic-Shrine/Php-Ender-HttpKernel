@@ -1,0 +1,3 @@
+ender.http.not_found: "न खोजे"
+ender.http.method_not_allowed: "मतगणनाको अनुमति"
+ender.http.internal_server_error: "सर्वेक्षण त्रुटि"

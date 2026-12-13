@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "@ info: status",
+  "ender.http.method_not_allowed": "Metodas neleistinas",
+  "ender.http.internal_server_error": "Vidinio serverio klaida",
+  "ender.http.handler_response_invalid": "Prašyme negali būti pateiktas pagrįstas atsakymas."
+}

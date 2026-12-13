@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Usayizi</text>
+  <text key="ender.http.method_not_allowed">I-Methode I-Methode I-Methode</text>
+  <text key="ender.http.internal_server_error">Usayizi we-internal server</text>
+  <text key="ender.http.handler_response_invalid">I-application ayikwazi ukujabulela isiphumo efanayo.</text>
+</translations>

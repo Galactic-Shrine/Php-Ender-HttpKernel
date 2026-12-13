@@ -1,0 +1,4 @@
+ender.http.not_found: "Không tìm thấy"
+ender.http.method_not_allowed: "Không cho phép phương pháp"
+ender.http.internal_server_error: "Lỗi máy phục vụ nội bộ"
+ender.http.handler_response_invalid: "Ứng dụng này không thể tạo ra đáp ứng hợp lệ."

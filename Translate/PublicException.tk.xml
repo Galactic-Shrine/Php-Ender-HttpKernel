@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<translations>
+  <text key="ender.http.not_found">Tapylmady</text>
+  <text key="ender.http.method_not_allowed">Bu usula rugsat berilmeýär</text>
+  <text key="ender.http.internal_server_error">Serweriň içerki ýalňyşlygy</text>
+  <text key="ender.http.handler_response_invalid">Programma dogry jogap berip bilmedi.</text>
+</translations>

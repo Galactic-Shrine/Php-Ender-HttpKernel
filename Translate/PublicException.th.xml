@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">ไม่พบ</text>
+  <text key="ender.http.method_not_allowed">ไม่อนุญาตให้ใช้วิธีการใด ๆ</text>
+  <text key="ender.http.internal_server_error">เกิดข้อผิดพลาดที่เซิร์ฟเวอร์ภายใน</text>
+  <text key="ender.http.handler_response_invalid">โปรแกรมไม่สามารถเรียกคําตอบที่ถูกต้องได้</text>
+</translations>

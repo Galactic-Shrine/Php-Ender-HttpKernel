@@ -1,0 +1,5 @@
+{
+  "ender.http.not_found": "Хамгийн сүүлийн үеийн",
+  "ender.http.method_not_allowed": "Хөгжөлгүй арга",
+  "ender.http.internal_server_error": "Интерьер сервер багц"
+}

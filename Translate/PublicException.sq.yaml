@@ -1,0 +1,4 @@
+ender.http.not_found: "Nuk u gjet"
+ender.http.method_not_allowed: "Metoda nuk lejohet"
+ender.http.internal_server_error: "Gabim i serverit të brendshëm"
+ender.http.handler_response_invalid: "Aplikativi nuk mund të japë një përgjigje të vlefshme."

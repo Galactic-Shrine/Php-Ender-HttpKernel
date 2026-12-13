@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "Não encontrado",
+  "ender.http.method_not_allowed": "Método não permitido",
+  "ender.http.internal_server_error": "Erro interno do servidor",
+  "ender.http.handler_response_invalid": "O pedido não pôde produzir uma resposta válida."
+}

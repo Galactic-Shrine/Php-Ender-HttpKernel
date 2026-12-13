@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Ti o ba</text>
+  <text key="ender.http.method_not_allowed">Iṣakoso ti ko le</text>
+  <text key="ender.http.internal_server_error">Iṣakoso Iṣakoso Server</text>
+</translations>

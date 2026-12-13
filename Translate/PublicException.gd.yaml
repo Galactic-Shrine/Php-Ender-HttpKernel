@@ -1,0 +1,4 @@
+ender.http.not_found: "Pàirt"
+ender.http.method_not_allowed: "Dùn Dè an Iar."
+ender.http.internal_server_error: "Gàidhlig · Server."
+ender.http.handler_response_invalid: "Tha an app tha thu fìor mu dàimh, fìor mu dàimh, fìor mu dàimh."

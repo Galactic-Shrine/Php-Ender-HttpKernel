@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Ọ dịghị</text>
+  <text key="ender.http.method_not_allowed">Ụdị Ọnụghị Ọnụ</text>
+  <text key="ender.http.internal_server_error">Internal Server Ọdịdị Ọdịdị</text>
+  <text key="ender.http.handler_response_invalid">Ọ bụrụ na ọ na-agba ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ.</text>
+</translations>

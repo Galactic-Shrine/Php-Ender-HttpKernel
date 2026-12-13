@@ -1,0 +1,5 @@
+{
+  "ender.http.not_found": "Nenalezeno",
+  "ender.http.method_not_allowed": "Metoda není povolena",
+  "ender.http.internal_server_error": "Chyba interního serveru"
+}

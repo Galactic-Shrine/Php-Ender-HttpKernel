@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "Niet gevonden",
+  "ender.http.method_not_allowed": "Methode niet toegestaan",
+  "ender.http.internal_server_error": "Interne serverfout",
+  "ender.http.handler_response_invalid": "De aanvraag kon geen geldig antwoord geven."
+}

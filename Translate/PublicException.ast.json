@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "Nun foi atopáu",
+  "ender.http.method_not_allowed": "Métodu non autorizáu",
+  "ender.http.internal_server_error": "L'error del servidor interior",
+  "ender.http.handler_response_invalid": "La aplicación nun podía producir una respuesta valida."
+}

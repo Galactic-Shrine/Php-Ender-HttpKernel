@@ -1,0 +1,3 @@
+ender.http.not_found: "හොයාගන්න බැරි"
+ender.http.method_not_allowed: "ප් රතිඵල නොකර"
+ender.http.internal_server_error: "Internal Server වැරදි"

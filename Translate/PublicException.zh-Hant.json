@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "找不到",
+  "ender.http.method_not_allowed": "不允許使用此方法",
+  "ender.http.internal_server_error": "伺服器內部錯誤",
+  "ender.http.handler_response_invalid": "该應用程式無法提供有效的回應。"
+}

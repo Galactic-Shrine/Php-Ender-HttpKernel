@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Не е открито</text>
+  <text key="ender.http.method_not_allowed">Метод, който не е разрешен</text>
+  <text key="ender.http.internal_server_error">Грешка във вътрешния сървър</text>
+  <text key="ender.http.handler_response_invalid">Заявлението не може да даде валиден отговор.</text>
+</translations>

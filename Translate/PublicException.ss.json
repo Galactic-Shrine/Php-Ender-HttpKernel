@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "Ngena ngemvume",
+  "ender.http.method_not_allowed": "Imikhiqizo Letihlobene",
+  "ender.http.internal_server_error": "Ngena ngemvume",
+  "ender.http.handler_response_invalid": "Ukubonisa yonke imiphumela imiphumela."
+}

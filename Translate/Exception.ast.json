@@ -1,0 +1,5 @@
+{
+  "ender.http.not_found": "Nun foi atopáu",
+  "ender.http.method_not_allowed": "Métodu non autorizáu",
+  "ender.http.internal_server_error": "L'error del servidor interior"
+}

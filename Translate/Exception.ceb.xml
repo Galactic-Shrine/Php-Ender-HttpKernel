@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Ang wala</text>
+  <text key="ender.http.method_not_allowed">Ang Method sa pag-usup sa</text>
+  <text key="ender.http.internal_server_error">Ang mga error sa server</text>
+</translations>

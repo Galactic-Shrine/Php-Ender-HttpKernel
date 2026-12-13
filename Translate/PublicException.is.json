@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "Ekki fundið",
+  "ender.http.method_not_allowed": "Aðferð sem ekki er leyft",
+  "ender.http.internal_server_error": "Internal server mistök",
+  "ender.http.handler_response_invalid": "Ákvarðan gæti ekki gefið gildi svör."
+}

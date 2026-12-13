@@ -9,5 +9,10 @@ use GalacticShrine\Ender\HttpFoundation\Response;
 
 final class ResponseCreatedEvent
 {
-    public function __construct(public readonly Request $Request, public Response $Response) {}
+    /** The default error flag excludes responses supplied by middleware, controllers or exception listeners. */
+    public function __construct(
+        public readonly Request $Request,
+        public Response $Response,
+        public readonly bool $IsDefaultError = false,
+    ) {}
 }

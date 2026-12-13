@@ -1,0 +1,3 @@
+ender.http.not_found: "Tak Ditemukan"
+ender.http.method_not_allowed: "Metode Tidak Diijinkan"
+ender.http.internal_server_error: "Galat Server Internal"

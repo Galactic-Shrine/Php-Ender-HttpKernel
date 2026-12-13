@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Sunan</text>
+  <text key="ender.http.method_not_allowed">Na&#x27;urorin da takarda</text>
+  <text key="ender.http.internal_server_error">Ƙungiyar Server</text>
+  <text key="ender.http.handler_response_invalid">The application zai iya yi yi a kan yanar da yanar.</text>
+</translations>

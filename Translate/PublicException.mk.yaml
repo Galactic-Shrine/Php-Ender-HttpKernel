@@ -1,0 +1,4 @@
+ender.http.not_found: "Не пронајдени"
+ender.http.method_not_allowed: "Методот не е дозволен"
+ender.http.internal_server_error: "Грешка на серверот"
+ender.http.handler_response_invalid: "Апликацијата не може да произведе валидна реакција."

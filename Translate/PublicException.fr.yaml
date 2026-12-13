@@ -1,0 +1,4 @@
+ender.http.not_found: "Page introuvable"
+ender.http.method_not_allowed: "Méthode interdite"
+ender.http.internal_server_error: "Erreur interne du serveur"
+ender.http.handler_response_invalid: "L’application n’a pas pu produire une réponse valide."

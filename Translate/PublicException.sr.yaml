@@ -1,0 +1,3 @@
+ender.http.not_found: "Није пронађен"
+ender.http.method_not_allowed: "Метода није дозвољена"
+ender.http.handler_response_invalid: "Апликација није могла да произведе важећи одговор."

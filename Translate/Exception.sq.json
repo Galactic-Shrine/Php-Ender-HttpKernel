@@ -1,0 +1,5 @@
+{
+  "ender.http.not_found": "Nuk u gjet",
+  "ender.http.method_not_allowed": "Metoda nuk lejohet",
+  "ender.http.internal_server_error": "Gabim i serverit të brendshëm"
+}

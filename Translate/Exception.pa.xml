@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">ਪਸੰਦ</text>
+  <text key="ender.http.method_not_allowed">ਮਦਦ ਕਰਨ ਲਈ ਯੋਗ ਨਹੀਂ</text>
+  <text key="ender.http.internal_server_error">ਇੰਟਰਨੈਸ਼ਨਲ ਸਰਵਰ ਹਵਾਲਾ</text>
+</translations>

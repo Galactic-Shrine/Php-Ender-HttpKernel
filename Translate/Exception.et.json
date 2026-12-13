@@ -1,0 +1,5 @@
+{
+  "ender.http.not_found": "Ei leitud",
+  "ender.http.method_not_allowed": "Meetod ei ole lubatud",
+  "ender.http.internal_server_error": "Sisemise serveri viga"
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Хамгийн сүүлийн үеийн</text>
+  <text key="ender.http.method_not_allowed">Хөгжөлгүй арга</text>
+  <text key="ender.http.internal_server_error">Интерьер сервер багц</text>
+  <text key="ender.http.handler_response_invalid">Загварын үр дүнтэй санал болгож болно.</text>
+</translations>

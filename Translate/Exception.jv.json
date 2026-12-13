@@ -1,0 +1,5 @@
+{
+  "ender.http.not_found": "Ing nggunakake",
+  "ender.http.method_not_allowed": "Metode sing ora diizinkan",
+  "ender.http.internal_server_error": "Kegagalan ing server"
+}

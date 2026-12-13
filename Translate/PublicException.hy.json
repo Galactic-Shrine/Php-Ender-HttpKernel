@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "Չինաստանում գտնվել է",
+  "ender.http.method_not_allowed": "Համագործակցություն չի թույլ է տալիս",
+  "ender.http.internal_server_error": "Internal Server սխալներ",
+  "ender.http.handler_response_invalid": "Թրամփը չի կարողացել առաջացնել ճիշտ պատասխանը."
+}

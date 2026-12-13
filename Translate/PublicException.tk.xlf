@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="tk" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.http.not_found">
+        <source>ender.http.not_found</source>
+        <target>Tapylmady</target>
+      </trans-unit>
+      <trans-unit id="ender.http.method_not_allowed">
+        <source>ender.http.method_not_allowed</source>
+        <target>Bu usula rugsat berilmeýär</target>
+      </trans-unit>
+      <trans-unit id="ender.http.internal_server_error">
+        <source>ender.http.internal_server_error</source>
+        <target>Serweriň içerki ýalňyşlygy</target>
+      </trans-unit>
+      <trans-unit id="ender.http.handler_response_invalid">
+        <source>ender.http.handler_response_invalid</source>
+        <target>Programma dogry jogap berip bilmedi.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

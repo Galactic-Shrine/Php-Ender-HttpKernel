@@ -1,0 +1,5 @@
+{
+  "ender.http.not_found": "Δε βρέθηκε",
+  "ender.http.method_not_allowed": "Δεν επιτρέπεται η μέθοδος",
+  "ender.http.internal_server_error": "Σφάλμα εσωτερικού εξυπηρετητή"
+}

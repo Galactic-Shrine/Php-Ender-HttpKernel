@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "കണ്ടെത്താനില്ല",
+  "ender.http.method_not_allowed": "അനുവദിക്കാത്ത രീതി",
+  "ender.http.internal_server_error": "Internal Server തെറ്റ്",
+  "ender.http.handler_response_invalid": "ആ പ്രയോഗം ഒരു യഥാർത്ഥ മറുപടി നൽകാൻ കഴിയില്ല."
+}

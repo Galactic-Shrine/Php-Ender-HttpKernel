@@ -1,0 +1,4 @@
+ender.http.not_found: "見つかりません"
+ender.http.method_not_allowed: "許可されていないメソッド"
+ender.http.internal_server_error: "サーバー内部エラー"
+ender.http.handler_response_invalid: "アプリケーションは有効な応答を生成できませんでした。"

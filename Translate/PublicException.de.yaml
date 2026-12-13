@@ -1,0 +1,4 @@
+ender.http.not_found: "Nicht gefunden"
+ender.http.method_not_allowed: "Methode nicht erlaubt"
+ender.http.internal_server_error: "Interner Serverfehler"
+ender.http.handler_response_invalid: "Der Antrag konnte keine gültige Antwort liefern."

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Ez da aurkitu</text>
+  <text key="ender.http.method_not_allowed">Metodoa ez da onartzen</text>
+  <text key="ender.http.internal_server_error">Zerbitzariaren barneko errorea</text>
+</translations>

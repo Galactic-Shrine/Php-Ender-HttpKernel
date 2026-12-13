@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">காணப்படவில்லை</text>
+  <text key="ender.http.method_not_allowed">அனுமதிக்கப்படாத வழிமுறைகள்</text>
+  <text key="ender.http.internal_server_error">Internal Server தவறு</text>
+  <text key="ender.http.handler_response_invalid">இது ஒரு சரியான பதிலளிக்க முடியாது.</text>
+</translations>

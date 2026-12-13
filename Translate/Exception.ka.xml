@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">არ ჩაწერილა</text>
+  <text key="ender.http.method_not_allowed">ადიიიიიიიიიი რაააააააააააა</text>
+  <text key="ender.http.internal_server_error">Internal Server შეცდომები</text>
+</translations>

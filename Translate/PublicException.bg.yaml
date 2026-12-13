@@ -1,0 +1,4 @@
+ender.http.not_found: "Не е открито"
+ender.http.method_not_allowed: "Метод, който не е разрешен"
+ender.http.internal_server_error: "Грешка във вътрешния сървър"
+ender.http.handler_response_invalid: "Заявлението не може да даде валиден отговор."

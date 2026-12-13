@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="mr" datatype="plaintext" original="Exception">
+    <body>
+      <trans-unit id="ender.http.not_found" xml:space="preserve"><source>Not Found</source><target>पाहिले नाही</target></trans-unit>
+      <trans-unit id="ender.http.method_not_allowed" xml:space="preserve"><source>Method Not Allowed</source><target>अनुमति नसलेल्या पद्धती</target></trans-unit>
+      <trans-unit id="ender.http.internal_server_error" xml:space="preserve"><source>Internal Server Error</source><target>आंतरिक सर्वर त्रुटि</target></trans-unit>
+    </body>
+  </file>
+</xliff>

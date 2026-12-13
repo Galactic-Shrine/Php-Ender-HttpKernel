@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Inte hittat</text>
+  <text key="ender.http.method_not_allowed">Metod som inte är tillåtet</text>
+  <text key="ender.http.internal_server_error">Intern serverfel</text>
+  <text key="ender.http.handler_response_invalid">Ansökan kan inte ge ett giltigt svar.</text>
+</translations>

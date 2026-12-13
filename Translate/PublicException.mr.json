@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "पाहिले नाही",
+  "ender.http.method_not_allowed": "अनुमति नसलेल्या पद्धती",
+  "ender.http.internal_server_error": "आंतरिक सर्वर त्रुटि",
+  "ender.http.handler_response_invalid": "ही प्रतिक्रिया योग्य प्रतिक्रिया देऊ शकत नाही."
+}

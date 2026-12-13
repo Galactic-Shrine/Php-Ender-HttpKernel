@@ -1,0 +1,3 @@
+ender.http.not_found: "Ni najdeno"
+ender.http.method_not_allowed: "Metoda ni dovoljena"
+ender.http.internal_server_error: "Napaka notranjega strežnika"

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Nenalezeno</text>
+  <text key="ender.http.method_not_allowed">Metoda není povolena</text>
+  <text key="ender.http.internal_server_error">Chyba interního serveru</text>
+  <text key="ender.http.handler_response_invalid">Žádost nemohla předložit platnou odpověď.</text>
+</translations>

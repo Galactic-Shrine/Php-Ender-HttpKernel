@@ -1,0 +1,3 @@
+ender.http.not_found: "نہیں پائی گئی"
+ender.http.method_not_allowed: "طریقت اجازت نہیں دی گئی"
+ender.http.internal_server_error: "اندرونی سرور ضلع"

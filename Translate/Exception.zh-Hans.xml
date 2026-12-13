@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">未找到</text>
+  <text key="ender.http.method_not_allowed">不允许使用此方法</text>
+  <text key="ender.http.internal_server_error">服务器内部错误</text>
+</translations>

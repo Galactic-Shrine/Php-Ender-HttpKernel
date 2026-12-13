@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "Ne trovita",
+  "ender.http.method_not_allowed": "La metodo ne permesas",
+  "ender.http.internal_server_error": "Interna Servilo Eraro",
+  "ender.http.handler_response_invalid": "La apliko ne povis produkti validan respondon."
+}

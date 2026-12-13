@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "نه پڌرو",
+  "ender.http.method_not_allowed": "نه موڪل آهي.",
+  "ender.http.internal_server_error": "داخلي سرور خطا",
+  "ender.http.handler_response_invalid": "ان درخواست تي ڪو درست جواب نه ڏنو وڃي."
+}

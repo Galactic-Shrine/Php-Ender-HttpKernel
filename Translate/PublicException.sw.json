@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "Haikupatikana",
+  "ender.http.method_not_allowed": "Utaratibu ambao haukuruhusiwa",
+  "ender.http.internal_server_error": "Makosa ya Server",
+  "ender.http.handler_response_invalid": "Maombi hayawezi kutoa jibu sahihi."
+}

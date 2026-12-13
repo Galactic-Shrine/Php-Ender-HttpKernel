@@ -1,0 +1,4 @@
+ender.http.not_found: "Usayizi"
+ender.http.method_not_allowed: "I-Methode I-Methode I-Methode"
+ender.http.internal_server_error: "Usayizi we-internal server"
+ender.http.handler_response_invalid: "I-application ayikwazi ukujabulela isiphumo efanayo."

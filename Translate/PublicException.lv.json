@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "Nav atrasts",
+  "ender.http.method_not_allowed": "Metode nav atļauta",
+  "ender.http.internal_server_error": "Iekšēja servera kļūda",
+  "ender.http.handler_response_invalid": "Programma nevarēja uzrādīt derīgu atbildi."
+}

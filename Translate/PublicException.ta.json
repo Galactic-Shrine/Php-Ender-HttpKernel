@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "காணப்படவில்லை",
+  "ender.http.method_not_allowed": "அனுமதிக்கப்படாத வழிமுறைகள்",
+  "ender.http.internal_server_error": "Internal Server தவறு",
+  "ender.http.handler_response_invalid": "இது ஒரு சரியான பதிலளிக்க முடியாது."
+}

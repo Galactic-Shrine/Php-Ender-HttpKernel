@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Ukubonisa</text>
+  <text key="ender.http.method_not_allowed">I-Methode I-Methode I-Methode I-Methode</text>
+  <text key="ender.http.internal_server_error">I-internal ye-server iinyanga</text>
+</translations>

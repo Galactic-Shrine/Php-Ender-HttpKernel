@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "Et gëtt",
+  "ender.http.method_not_allowed": "Methode ass nicht autoriséiert",
+  "ender.http.internal_server_error": "Internal Server Fehler",
+  "ender.http.handler_response_invalid": "De App kann eng valid Reaktioun produzéieren."
+}

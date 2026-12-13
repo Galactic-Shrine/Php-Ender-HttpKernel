@@ -1,0 +1,5 @@
+{
+  "ender.http.not_found": "Ei löytynyt",
+  "ender.http.method_not_allowed": "Menetelmää ei sallita",
+  "ender.http.internal_server_error": "Sisäinen palvelinvirhe"
+}

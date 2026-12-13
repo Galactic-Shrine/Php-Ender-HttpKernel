@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "Tapylmady",
+  "ender.http.method_not_allowed": "Bu usula rugsat berilmeýär",
+  "ender.http.internal_server_error": "Serweriň içerki ýalňyşlygy",
+  "ender.http.handler_response_invalid": "Programma dogry jogap berip bilmedi."
+}

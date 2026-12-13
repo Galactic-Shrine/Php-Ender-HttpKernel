@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="pa" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.http.not_found" xml:space="preserve"><source>Not Found</source><target>ਪਸੰਦ</target></trans-unit>
+      <trans-unit id="ender.http.method_not_allowed" xml:space="preserve"><source>Method Not Allowed</source><target>ਮਦਦ ਕਰਨ ਲਈ ਯੋਗ ਨਹੀਂ</target></trans-unit>
+      <trans-unit id="ender.http.internal_server_error" xml:space="preserve"><source>Internal Server Error</source><target>ਇੰਟਰਨੈਸ਼ਨਲ ਸਰਵਰ ਹਵਾਲਾ</target></trans-unit>
+      <trans-unit id="ender.http.handler_response_invalid" xml:space="preserve"><source>The application could not produce a valid response.</source><target>ਪੋਸਟ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ, ਜੋ ਕਿ ਇੱਕ ਚੰਗਾ ਜਵਾਬ ਪ੍ਰਾਪਤ ਕਰ ਸਕਦਾ ਹੈ.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

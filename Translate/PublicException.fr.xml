@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Page introuvable</text>
+  <text key="ender.http.method_not_allowed">Méthode interdite</text>
+  <text key="ender.http.internal_server_error">Erreur interne du serveur</text>
+  <text key="ender.http.handler_response_invalid">L’application n’a pas pu produire une réponse valide.</text>
+</translations>

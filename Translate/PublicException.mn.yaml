@@ -1,0 +1,4 @@
+ender.http.not_found: "Хамгийн сүүлийн үеийн"
+ender.http.method_not_allowed: "Хөгжөлгүй арга"
+ender.http.internal_server_error: "Интерьер сервер багц"
+ender.http.handler_response_invalid: "Загварын үр дүнтэй санал болгож болно."

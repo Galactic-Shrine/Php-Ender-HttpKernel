@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "Ez da aurkitu",
+  "ender.http.method_not_allowed": "Metodoa ez da onartzen",
+  "ender.http.internal_server_error": "Zerbitzariaren barneko errorea",
+  "ender.http.handler_response_invalid": "Aplikazioak ezin izan du baliozko erantzunik eman."
+}

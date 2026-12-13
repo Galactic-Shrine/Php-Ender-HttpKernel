@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "teu ditemui",
+  "ender.http.method_not_allowed": "Kaedah anu teu diizinkeun",
+  "ender.http.internal_server_error": "Lalakina anu dimaksud nyaéta:",
+  "ender.http.handler_response_invalid": "Aplikasi ieu teu bisa nyadiakeun jawaban valid."
+}

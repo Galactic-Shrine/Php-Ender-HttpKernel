@@ -1,0 +1,5 @@
+{
+  "ender.http.not_found": "未找到",
+  "ender.http.method_not_allowed": "不允许使用此方法",
+  "ender.http.internal_server_error": "服务器内部错误"
+}

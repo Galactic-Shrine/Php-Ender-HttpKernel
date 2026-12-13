@@ -1,0 +1,5 @@
+{
+  "ender.http.not_found": "یافت نشد",
+  "ender.http.method_not_allowed": "روش هایی که اجازه نمی دهند",
+  "ender.http.internal_server_error": "خطای Internal Server Error"
+}

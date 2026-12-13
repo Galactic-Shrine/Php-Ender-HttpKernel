@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Не пронајдени</text>
+  <text key="ender.http.method_not_allowed">Методот не е дозволен</text>
+  <text key="ender.http.internal_server_error">Грешка на серверот</text>
+</translations>

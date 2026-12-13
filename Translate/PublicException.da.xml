@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Ikke fundet</text>
+  <text key="ender.http.method_not_allowed">Metode ikke tilladt</text>
+  <text key="ender.http.internal_server_error">Intern serverfejl</text>
+  <text key="ender.http.handler_response_invalid">Ansøgningen kunne ikke give et gyldigt svar.</text>
+</translations>

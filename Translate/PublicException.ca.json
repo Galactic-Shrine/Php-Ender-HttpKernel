@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "No s' ha trobat",
+  "ender.http.method_not_allowed": "No es permet el mètode",
+  "ender.http.internal_server_error": "Error intern del servidor",
+  "ender.http.handler_response_invalid": "L' aplicació no ha pogut produir una resposta vàlida."
+}

@@ -1,0 +1,4 @@
+ender.http.not_found: "Nie znaleziono"
+ender.http.method_not_allowed: "Metoda niedopuszczalna"
+ender.http.internal_server_error: "Błąd serwera wewnętrznego"
+ender.http.handler_response_invalid: "Wniosek nie mógł przedstawić ważnej odpowiedzi."

@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "Не знайшлі",
+  "ender.http.method_not_allowed": "Методы не дазволены",
+  "ender.http.internal_server_error": "Інтэрнэт-серверныя праблемы",
+  "ender.http.handler_response_invalid": "Гэтая заява не можа выклікаць важны адказ."
+}

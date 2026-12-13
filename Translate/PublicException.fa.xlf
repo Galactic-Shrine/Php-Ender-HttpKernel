@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="fa" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.http.not_found" xml:space="preserve"><source>Not Found</source><target>یافت نشد</target></trans-unit>
+      <trans-unit id="ender.http.method_not_allowed" xml:space="preserve"><source>Method Not Allowed</source><target>روش هایی که اجازه نمی دهند</target></trans-unit>
+      <trans-unit id="ender.http.internal_server_error" xml:space="preserve"><source>Internal Server Error</source><target>خطای Internal Server Error</target></trans-unit>
+      <trans-unit id="ender.http.handler_response_invalid" xml:space="preserve"><source>The application could not produce a valid response.</source><target>این برنامه نمی تواند یک پاسخ معتبر ایجاد کند.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

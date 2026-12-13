@@ -1,0 +1,5 @@
+{
+  "ender.http.not_found": "לא מצא",
+  "ender.http.method_not_allowed": "אין די שיטות",
+  "ender.http.internal_server_error": "שגיאה שגיאה Server"
+}

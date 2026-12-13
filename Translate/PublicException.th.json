@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "ไม่พบ",
+  "ender.http.method_not_allowed": "ไม่อนุญาตให้ใช้วิธีการใด ๆ",
+  "ender.http.internal_server_error": "เกิดข้อผิดพลาดที่เซิร์ฟเวอร์ภายใน",
+  "ender.http.handler_response_invalid": "โปรแกรมไม่สามารถเรียกคําตอบที่ถูกต้องได้"
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Pàirt</text>
+  <text key="ender.http.method_not_allowed">Dùn Dè an Iar.</text>
+  <text key="ender.http.internal_server_error">Gàidhlig · Server.</text>
+</translations>

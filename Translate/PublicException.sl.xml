@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Ni najdeno</text>
+  <text key="ender.http.method_not_allowed">Metoda ni dovoljena</text>
+  <text key="ender.http.internal_server_error">Napaka notranjega strežnika</text>
+  <text key="ender.http.handler_response_invalid">Vloga ni mogla dati veljavnega odgovora.</text>
+</translations>

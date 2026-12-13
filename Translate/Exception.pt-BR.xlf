@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="pt-BR" datatype="plaintext" original="Exception">
+    <body>
+      <trans-unit id="ender.http.not_found" xml:space="preserve"><source>Not Found</source><target>Não Encontrado.</target></trans-unit>
+      <trans-unit id="ender.http.method_not_allowed" xml:space="preserve"><source>Method Not Allowed</source><target>Método não permitido</target></trans-unit>
+      <trans-unit id="ender.http.internal_server_error" xml:space="preserve"><source>Internal Server Error</source><target>Erro interno do servidor</target></trans-unit>
+    </body>
+  </file>
+</xliff>

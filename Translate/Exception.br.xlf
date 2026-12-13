@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="br" datatype="plaintext" original="Exception">
+    <body>
+      <trans-unit id="ender.http.not_found" xml:space="preserve"><source>Not Found</source><target>Ne e e e</target></trans-unit>
+      <trans-unit id="ender.http.method_not_allowed" xml:space="preserve"><source>Method Not Allowed</source><target>Metod e e non e non e non</target></trans-unit>
+    </body>
+  </file>
+</xliff>

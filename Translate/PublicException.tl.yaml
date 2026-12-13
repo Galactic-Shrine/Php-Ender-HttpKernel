@@ -1,0 +1,4 @@
+ender.http.not_found: "Hindi Nasumpungan"
+ender.http.method_not_allowed: "Hindi Pinahintulutan ang Pamamaraan"
+ender.http.internal_server_error: "Internasyunal na Pagkakamali"
+ender.http.handler_response_invalid: "Ang pagkakapit ay hindi maaaring magbunga ng makatuwirang pagtugon."

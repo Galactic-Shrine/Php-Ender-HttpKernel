@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "pa jwenn",
+  "ender.http.method_not_allowed": "Metòd yo pa pèmèt",
+  "ender.http.internal_server_error": "Sèvè Internal Error",
+  "ender.http.handler_response_invalid": "Nan aplikasyon sa yo pa gen yon reponn valè."
+}

@@ -1,0 +1,4 @@
+ender.http.not_found: "ບໍ່ມີ"
+ender.http.method_not_allowed: "ວິທີການທີ່ບໍ່ສາມາດ"
+ender.http.internal_server_error: "ລະຫັດ QR Server Error"
+ender.http.handler_response_invalid: "ການນໍາໃຊ້ໄດ້ບໍ່ສາມາດຜະລິດຄວາມປອດໄພ."

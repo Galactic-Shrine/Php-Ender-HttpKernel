@@ -1,0 +1,5 @@
+{
+  "ender.http.not_found": "មិនបានរកឃើញ",
+  "ender.http.method_not_allowed": "ប្រភេទមិនអាចរកបាន",
+  "ender.http.internal_server_error": "ប្រព័ន្ធប្រតិបត្តិការ Internal Server Error"
+}

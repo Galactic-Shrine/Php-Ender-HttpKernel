@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">No s&#x27; ha trobat</text>
+  <text key="ender.http.method_not_allowed">No es permet el mètode</text>
+  <text key="ender.http.internal_server_error">Error intern del servidor</text>
+</translations>

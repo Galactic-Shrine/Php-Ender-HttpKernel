@@ -1,0 +1,3 @@
+ender.http.not_found: "Nenájdené"
+ender.http.method_not_allowed: "Metóda nie je povolená"
+ender.http.internal_server_error: "Interná chyba servera"

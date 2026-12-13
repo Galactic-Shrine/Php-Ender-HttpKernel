@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">មិនបានរកឃើញ</text>
+  <text key="ender.http.method_not_allowed">ប្រភេទមិនអាចរកបាន</text>
+  <text key="ender.http.internal_server_error">ប្រព័ន្ធប្រតិបត្តិការ Internal Server Error</text>
+  <text key="ender.http.handler_response_invalid">កម្មវិធីនេះមិនអាចធ្វើឱ្យប្រាកដប្រាកដប្រាកដប្រាកដប្រាកដ។</text>
+</translations>

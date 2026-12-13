@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Nije pronađeno</text>
+  <text key="ender.http.method_not_allowed">Metoda nije dozvoljena</text>
+  <text key="ender.http.internal_server_error">Interni server pogreška</text>
+  <text key="ender.http.handler_response_invalid">Prijava nije mogla donijeti valjan odgovor.</text>
+</translations>

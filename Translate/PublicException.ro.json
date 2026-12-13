@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "Negăsit",
+  "ender.http.method_not_allowed": "Metoda nu este permisă",
+  "ender.http.internal_server_error": "Eroare server intern",
+  "ender.http.handler_response_invalid": "Cererea nu a putut produce un răspuns valabil."
+}

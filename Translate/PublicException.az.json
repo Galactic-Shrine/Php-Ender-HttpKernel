@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "Qeydiyyat",
+  "ender.http.method_not_allowed": "Metod qarşılaşdırmaq",
+  "ender.http.internal_server_error": "Daxili Server Hatası",
+  "ender.http.handler_response_invalid": "Proqram mövcud bir cavab istehsal edə bilər."
+}

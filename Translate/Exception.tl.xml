@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Hindi Nasumpungan</text>
+  <text key="ender.http.method_not_allowed">Hindi Pinahintulutan ang Pamamaraan</text>
+  <text key="ender.http.internal_server_error">Internasyunal na Pagkakamali</text>
+</translations>

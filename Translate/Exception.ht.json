@@ -1,0 +1,5 @@
+{
+  "ender.http.not_found": "pa jwenn",
+  "ender.http.method_not_allowed": "Metòd yo pa pèmèt",
+  "ender.http.internal_server_error": "Sèvè Internal Error"
+}

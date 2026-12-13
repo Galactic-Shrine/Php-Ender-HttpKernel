@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Δε βρέθηκε</text>
+  <text key="ender.http.method_not_allowed">Δεν επιτρέπεται η μέθοδος</text>
+  <text key="ender.http.internal_server_error">Σφάλμα εσωτερικού εξυπηρετητή</text>
+  <text key="ender.http.handler_response_invalid">Η αίτηση δεν μπόρεσε να δώσει έγκυρη απάντηση.</text>
+</translations>

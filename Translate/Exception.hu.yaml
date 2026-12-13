@@ -1,0 +1,3 @@
+ender.http.not_found: "Nem található"
+ender.http.method_not_allowed: "A módszer nem megengedett"
+ender.http.internal_server_error: "Belső kiszolgálási hiba"

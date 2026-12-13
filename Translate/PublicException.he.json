@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "לא נמצא",
+  "ender.http.method_not_allowed": "השיטה אינה מותרת",
+  "ender.http.internal_server_error": "שגיאת שרת פנימית",
+  "ender.http.handler_response_invalid": "היישום לא יכול לייצר תגובה תקפה."
+}

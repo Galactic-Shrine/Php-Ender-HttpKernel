@@ -1,0 +1,5 @@
+{
+  "ender.http.not_found": "Ikke funnet",
+  "ender.http.method_not_allowed": "Metoden er ikke tillatt",
+  "ender.http.internal_server_error": "Intern serverfeil"
+}

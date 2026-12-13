@@ -1,0 +1,5 @@
+{
+  "ender.http.not_found": "Ne pronađeno",
+  "ender.http.method_not_allowed": "Metoda nije dopuštena",
+  "ender.http.internal_server_error": "Interni server pogreške"
+}

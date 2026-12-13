@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<translations>
+  <text key="ender.http.not_found">ނުފެނުނު</text>
+  <text key="ender.http.method_not_allowed">ގޮތަކީ ހުއްދަނުވާ ގޮތެކެވެ.</text>
+  <text key="ender.http.internal_server_error">ސާރވާރގެ އެތެރޭގެ ކުށެއް</text>
+</translations>

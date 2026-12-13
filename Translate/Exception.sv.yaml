@@ -1,0 +1,3 @@
+ender.http.not_found: "Inte hittat"
+ender.http.method_not_allowed: "Metod som inte är tillåtet"
+ender.http.internal_server_error: "Intern serverfel"

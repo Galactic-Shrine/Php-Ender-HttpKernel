@@ -1,0 +1,3 @@
+ender.http.not_found: "pas trobat"
+ender.http.method_not_allowed: "Mètode pas autorizat"
+ender.http.internal_server_error: "L'error de l'internal"

@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "غير موجود",
+  "ender.http.method_not_allowed": "الطريقة غير مسموح بها",
+  "ender.http.internal_server_error": "خطأ داخلي في الخادم",
+  "ender.http.handler_response_invalid": "ولا يمكن أن يسفر الطلب عن رد صحيح."
+}

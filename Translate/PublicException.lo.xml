@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">ບໍ່ມີ</text>
+  <text key="ender.http.method_not_allowed">ວິທີການທີ່ບໍ່ສາມາດ</text>
+  <text key="ender.http.internal_server_error">ລະຫັດ QR Server Error</text>
+  <text key="ender.http.handler_response_invalid">ການນໍາໃຊ້ໄດ້ບໍ່ສາມາດຜະລິດຄວາມປອດໄພ.</text>
+</translations>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Не найдено</text>
+  <text key="ender.http.method_not_allowed">Метод не допускается</text>
+  <text key="ender.http.internal_server_error">Ошибка внутреннего сервера</text>
+  <text key="ender.http.handler_response_invalid">Заявка не может дать действительного ответа.</text>
+</translations>

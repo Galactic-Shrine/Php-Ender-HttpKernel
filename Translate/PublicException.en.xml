@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Not Found</text>
+  <text key="ender.http.method_not_allowed">Method Not Allowed</text>
+  <text key="ender.http.internal_server_error">Internal Server Error</text>
+  <text key="ender.http.handler_response_invalid">The application could not produce a valid response.</text>
+</translations>

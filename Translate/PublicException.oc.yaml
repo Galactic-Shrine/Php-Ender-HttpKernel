@@ -1,0 +1,4 @@
+ender.http.not_found: "pas trobat"
+ender.http.method_not_allowed: "Mètode pas autorizat"
+ender.http.internal_server_error: "L'error de l'internal"
+ender.http.handler_response_invalid: "L'aplicacion pòt pas produire una responsa valida."

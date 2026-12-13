@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">לא מצא</text>
+  <text key="ender.http.method_not_allowed">אין די שיטות</text>
+  <text key="ender.http.internal_server_error">שגיאה שגיאה Server</text>
+</translations>

@@ -1,0 +1,3 @@
+ender.http.not_found: "पाहिले नाही"
+ender.http.method_not_allowed: "अनुमति नसलेल्या पद्धती"
+ender.http.internal_server_error: "आंतरिक सर्वर त्रुटि"

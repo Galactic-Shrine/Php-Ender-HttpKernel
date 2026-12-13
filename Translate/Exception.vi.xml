@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Không tìm thấy</text>
+  <text key="ender.http.method_not_allowed">Không cho phép phương pháp</text>
+  <text key="ender.http.internal_server_error">Lỗi máy phục vụ nội bộ</text>
+</translations>

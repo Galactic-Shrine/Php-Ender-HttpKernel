@@ -1,0 +1,4 @@
+ender.http.not_found: "Ikke fundet"
+ender.http.method_not_allowed: "Metode ikke tilladt"
+ender.http.internal_server_error: "Intern serverfejl"
+ender.http.handler_response_invalid: "Ansøgningen kunne ikke give et gyldigt svar."

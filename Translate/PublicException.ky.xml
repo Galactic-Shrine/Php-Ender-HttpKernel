@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Табылган эмес</text>
+  <text key="ender.http.method_not_allowed">Методго уруксат берилбейт</text>
+  <text key="ender.http.internal_server_error">Ички сервердин катасы</text>
+  <text key="ender.http.handler_response_invalid">Арыз жарактуу жооп бере алган жок.</text>
+</translations>

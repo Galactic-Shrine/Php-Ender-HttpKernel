@@ -1,0 +1,4 @@
+ender.http.not_found: "Не знайдено"
+ender.http.method_not_allowed: "Спосіб не допускається"
+ender.http.internal_server_error: "Внутрішня помилка сервера"
+ender.http.handler_response_invalid: "Додаток не може випускати дійсну відповідь."

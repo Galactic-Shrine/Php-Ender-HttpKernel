@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "အဆိုပါမရှိ",
+  "ender.http.method_not_allowed": "အခြေခံအခြေခံအခြေခံအခြေခံအခြေခံ",
+  "ender.http.internal_server_error": "Internal Server ကိုအာမခံ",
+  "ender.http.handler_response_invalid": "အဆိုပါ application ကို valid response ကိုထုတ်လုပ်နိုင်မဟုတ်။"
+}

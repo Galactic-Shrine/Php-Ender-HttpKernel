@@ -1,0 +1,5 @@
+{
+  "ender.http.not_found": "Níl an Tweet seo ar fáil",
+  "ender.http.method_not_allowed": "Modh Gan Ceadú",
+  "ender.http.internal_server_error": "Earráid Freastalaí Inmheánach"
+}

@@ -1,0 +1,4 @@
+ender.http.not_found: "Ket ti"
+ender.http.method_not_allowed: "Kitaen dagiti ladawan."
+ender.http.internal_server_error: "Agbiruk iti server error."
+ender.http.handler_response_invalid: "Ti aplikasion ket saan a makakita iti valid response."

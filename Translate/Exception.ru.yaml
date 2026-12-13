@@ -1,0 +1,3 @@
+ender.http.not_found: "Не найдено"
+ender.http.method_not_allowed: "Метод не допускается"
+ender.http.internal_server_error: "Ошибка внутреннего сервера"

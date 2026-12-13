@@ -1,0 +1,4 @@
+ender.http.not_found: "Не найдено"
+ender.http.method_not_allowed: "Метод не допускается"
+ender.http.internal_server_error: "Ошибка внутреннего сервера"
+ender.http.handler_response_invalid: "Заявка не может дать действительного ответа."

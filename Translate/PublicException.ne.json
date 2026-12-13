@@ -1,0 +1,6 @@
+{
+  "ender.http.not_found": "न खोजे",
+  "ender.http.method_not_allowed": "मतगणनाको अनुमति",
+  "ender.http.internal_server_error": "सर्वेक्षण त्रुटि",
+  "ender.http.handler_response_invalid": "तर, अनुरोध नै वैध प्रतिक्रिया प्राप्त गर्न सकेको छैन ।"
+}

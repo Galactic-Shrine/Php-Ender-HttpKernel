@@ -1,0 +1,5 @@
+{
+  "ender.http.not_found": "ނުފެނުނު",
+  "ender.http.method_not_allowed": "ގޮތަކީ ހުއްދަނުވާ ގޮތެކެވެ.",
+  "ender.http.internal_server_error": "ސާރވާރގެ އެތެރޭގެ ކުށެއް"
+}

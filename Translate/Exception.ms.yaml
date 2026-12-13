@@ -1,0 +1,3 @@
+ender.http.not_found: "Tidak Ditemukan"
+ender.http.method_not_allowed: "Metode Ikhlas yang Tidak Diizinkan"
+ender.http.internal_server_error: "Kesalahan Pelayan Internal Wagon"

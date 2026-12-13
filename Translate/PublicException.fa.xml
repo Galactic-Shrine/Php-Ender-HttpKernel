@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">یافت نشد</text>
+  <text key="ender.http.method_not_allowed">روش هایی که اجازه نمی دهند</text>
+  <text key="ender.http.internal_server_error">خطای Internal Server Error</text>
+  <text key="ender.http.handler_response_invalid">این برنامه نمی تواند یک پاسخ معتبر ایجاد کند.</text>
+</translations>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">teu ditemui</text>
+  <text key="ender.http.method_not_allowed">Kaedah anu teu diizinkeun</text>
+  <text key="ender.http.internal_server_error">Lalakina anu dimaksud nyaéta:</text>
+  <text key="ender.http.handler_response_invalid">Aplikasi ieu teu bisa nyadiakeun jawaban valid.</text>
+</translations>

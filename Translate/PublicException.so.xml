@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Shiinaha</text>
+  <text key="ender.http.method_not_allowed">Ka mid ah oo ka mid ka mid ah</text>
+  <text key="ender.http.internal_server_error">Qalabka ah ee Server</text>
+  <text key="ender.http.handler_response_invalid">Haku waa in ay ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid.</text>
+</translations>

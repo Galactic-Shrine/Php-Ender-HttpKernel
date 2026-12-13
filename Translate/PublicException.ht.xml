@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">pa jwenn</text>
+  <text key="ender.http.method_not_allowed">Metòd yo pa pèmèt</text>
+  <text key="ender.http.internal_server_error">Sèvè Internal Error</text>
+  <text key="ender.http.handler_response_invalid">Nan aplikasyon sa yo pa gen yon reponn valè.</text>
+</translations>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">Ei leitud</text>
+  <text key="ender.http.method_not_allowed">Meetod ei ole lubatud</text>
+  <text key="ender.http.internal_server_error">Sisemise serveri viga</text>
+</translations>

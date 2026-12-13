@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">न खोजे</text>
+  <text key="ender.http.method_not_allowed">मतगणनाको अनुमति</text>
+  <text key="ender.http.internal_server_error">सर्वेक्षण त्रुटि</text>
+  <text key="ender.http.handler_response_invalid">तर, अनुरोध नै वैध प्रतिक्रिया प्राप्त गर्न सकेको छैन ।</text>
+</translations>

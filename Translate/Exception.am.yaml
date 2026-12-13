@@ -1,0 +1,3 @@
+ender.http.not_found: "አግኝቷል"
+ender.http.method_not_allowed: "ማረጋገጫ አይችልም"
+ender.http.internal_server_error: "Internal Server ፎቶዎች"

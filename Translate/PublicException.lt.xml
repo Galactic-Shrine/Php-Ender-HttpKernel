@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.http.not_found">@ info: status</text>
+  <text key="ender.http.method_not_allowed">Metodas neleistinas</text>
+  <text key="ender.http.internal_server_error">Vidinio serverio klaida</text>
+  <text key="ender.http.handler_response_invalid">Prašyme negali būti pateiktas pagrįstas atsakymas.</text>
+</translations>

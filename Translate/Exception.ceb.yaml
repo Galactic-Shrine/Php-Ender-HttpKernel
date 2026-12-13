@@ -1,0 +1,3 @@
+ender.http.not_found: "Ang wala"
+ender.http.method_not_allowed: "Ang Method sa pag-usup sa"
+ender.http.internal_server_error: "Ang mga error sa server"
